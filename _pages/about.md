@@ -25,11 +25,20 @@ Before CMU, I earned a BS in [Mathematics](https://www.wm.edu/as/mathematics/) a
 
 ## Featured Research
 {% for post in site.posts limit:2 %}
-  {% include archive-single.html %}
+  {% unless post.personal %}
+    {% include archive-single.html %}
+  {% endunless %}
 {% endfor %}
-<p><a href="/blog/">View all research blog posts →</a></p>
+<p><a href="/blog/">View all blog posts →</a></p>
+
+## Personal Blog
+{% for post in site.posts limit:1 %}
+  {% if post.personal %}
+    {% include archive-single.html %}
+  {% endif %}
+{% endfor %}
+<p><a href="/blog/">View all blog posts →</a></p>
 
 ---
 
-
-<i>Last Updated: November 11th, 2026</i>
+<i>Last Updated: December 22nd, 2026</i>
