@@ -7,18 +7,11 @@ layout: single
 tags:
   - books
   - personal
-excerpt: "My 10 favorite reads of 2026, plus a few honorable mentions."
----
-
----
-title: 'My Favorite Reads of 2026'
-date: 2026-12-22
-permalink: /posts/2026/favoritebooks/
-personal: true
-excerpt: "My 10 favorite books from a year of reading, plus a few honorable mentions."
-tags:
-  - books
-  - personal
+excerpt: >-
+  <img src="/assets/images/favorites.png" alt="Favorite reads of 2026"
+       style="width:60%;height:auto;margin-bottom:0.6em;">
+  <br>
+  My 10 favorite reads of 2026, plus a few honorable mentions.
 ---
 
 I've read over 80 books this year, some new and some that have been on my list for ages. Here are my 10 favorites, plus a few honorable mentions.
